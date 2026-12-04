@@ -1,15 +1,16 @@
 # NOVA DRIFT
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node 22](https://img.shields.io/badge/Node-22-green.svg)](https://nodejs.org/)
-[![Offline](https://img.shields.io/badge/Offline-No%20network-blue.svg)](https://en.wikipedia.org/wiki/Offline)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/Nocturnalresearch/best-space-exploration-game-20261204-1200/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/Nocturnalresearch/best-space-exploration-game-20261204-1200/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A deep-space survey game. Pilot a small survey ship across a large star sector,
 scan planets, asteroid fields, a derelict station and a whispering anomaly, mine
 ferric rocks for credits, dodge asteroids, void mites and solar flares — then fly
 into the warp gate and do it all again, harder.
 
-Built for the make.fun competition **best-space-exploration-game-20261204-1200**.
+Built for the make.fun competition **best-space-exploration-game-20261204-1200** —
+see the bounty at [make.fun](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
 ## How to play
 
